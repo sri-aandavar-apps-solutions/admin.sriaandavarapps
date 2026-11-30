@@ -1,0 +1,15 @@
+{
+  "name": "app-install-admin",
+  "version": "1.0.0",
+  "description": "Play Store Install Referrer Analytics Platform",
+  "scripts": {
+    "install:all": "cd api && npm install && cd ../frontend && npm install",
+    "dev:api": "cd api && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev": "npm run dev:api & npm run dev:frontend",
+    "build": "cd frontend && npm run build",
+    "start": "cd api && npm start"
+  },
+  "author": "",
+  "license": "ISC"
+}
